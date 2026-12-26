@@ -1,0 +1,21 @@
+product_id,product_name,category,unit_of_measure,monthly_demand,target_unit_price_eur,status,criticality,requires_review
+P001,Ball bearing 6205,Mechanical,EA,200.0,12,Active,High,False
+P002,Timing belt HTD,Mechanical,EA,100.0,22,Active,High,False
+P003,Shaft coupling,Mechanical,EA,50.0,45,Phase-out,High,False
+P004,Hydraulic valve,Hydraulics,EA,150.0,120,Active,Low,True
+P005,Hydraulic hose,Hydraulics,EA,200.0,35,Active,Low,True
+P006,Pressure sensor,Sensors,EA,100.0,85,Active,Medium,True
+P007,Unknown Product,Sensors,EA,50.0,48,Active,Low,True
+P008,Proximity sensor,Sensors,EA,200.0,32,Active,High,False
+P009,PLC module,Electrical,EA,50.0,280,Active,Low,True
+P010,Relay 24V,Electrical,EA,100.0,15,Active,High,False
+P011,Circuit breaker,Electrical,EA,100.0,28,Active,Medium,False
+P012,Servo motor,Electrical,EA,200.0,420,Phase-out,Low,False
+P013,Steel bracket,Mechanical,EA,200.0,8,Active,Medium,False
+P014,Aluminium housing,Mechanical,EA,200.0,55,Active,Low,False
+P015,Pneumatic cylinder,Pneumatics,EA,200.0,95,Active,Low,False
+P016,Solenoid valve,Pneumatics,EA,100.0,65,Active,High,False
+P017,Air filter,Pneumatics,EA,500.0,24,Phase-out,Medium,False
+P018,Industrial connector,Electrical,EA,100.0,18,Active,High,False
+P019,Encoder,Sensors,EA,100.0,110,Active,Medium,False
+P020,Safety switch,Electrical,EA,500.0,75,Active,High,False

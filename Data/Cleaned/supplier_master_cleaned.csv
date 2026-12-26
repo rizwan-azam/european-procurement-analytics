@@ -1,0 +1,12 @@
+supplier_id,supplier_name,country,city,currency,payment_terms_days,lead_time_days,status,email,on_time_delivery_pct,onboard_date,requires_review
+S001,Alpine Components,Austria,Linz,EUR,60.0,6.0,Active,sales1@supplier1.example,96.0,2024-01-15,False
+S002,Rhein Industrial,Germany,Stuttgart,EUR,45.0,10.0,Active,sales2@supplier2.example,87.0,2024-01-15,False
+S003,Midlands Engineering,United Kingdom,Birmingham,GBP,60.0,6.0,Preferred,sales3@supplier3.example,96.0,2024-01-15,False
+S004,Swiss Precision,Switzerland,Basel,CHF,60.0,5.0,Preferred,,91.0,2024-01-15,True
+S005,Great Lakes Parts,United States,Detroit,USD,,3.0,Active,sales5@supplier5.example,88.0,2024-01-15,True
+S006,Kanto Industrial,Japan,Tokyo,JPY,30.0,21.0,Preferred,sales6@supplier6.example,85.0,2024-01-15,False
+S007,Bavarian Supply,Germany,Munich,EUR,60.0,9.0,Preferred,sales7@supplier7.example,,2024-01-15,True
+S008,Pacific Motion,United States,Seattle,USD,60.0,20.0,Active,sales8@supplier8.example,88.0,,True
+S009,Osaka Components,Japan,Osaka,JPY,45.0,21.0,Active,sales9@supplier9.example,97.0,2024-01-15,False
+S010,Helvetic Controls,Switzerland,Zurich,CHF,30.0,8.0,Preferred,sales10@supplier10.example,91.0,2024-01-15,False
+S011,Midlands Engineering Ltd,United Kingdom,Birmingham,GBP,60.0,6.0,Preferred,sales3@supplier3.example,96.0,2024-01-15,False

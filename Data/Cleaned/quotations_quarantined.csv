@@ -1,0 +1,23 @@
+quotation_id,product_id,supplier_id,quote_date,valid_until,currency,unit_price,quoted_quantity,minimum_order_quantity,discount_pct,freight_total,lead_time_days,incoterm,status,quarantine_reason,requires_review
+Q0011,P003,S003,2026-12-01,2027-01-31,GBP,34.4,50,10,0,78.22,27.0,FCA,Received,Ambiguous supplier ID,
+Q0013,P004,S999,2026-12-01,2027-01-31,USD,133.54,200,10,2,106.7,26.0,FCA,Received,Invalid supplier ID,
+Q0015,P004,S003,2026-12-01,2027-01-31,GBP,86.93,200,20,0,41.05,22.0,EXW,Received,Ambiguous supplier ID,
+Q0016,P999,S010,2026-12-01,2027-01-31,CHF,101.71,200,10,0,45.19,11.0,DAP,Received,Invalid product ID,
+Q0033,P009,S003,2026-12-01,2027-01-31,GBP,226.07,50,50,5,33.79,23.0,EXW,Received,Ambiguous supplier ID,
+Q0040,P010,S003,2026-12-01,2027-01-31, usd ,14.99,100,10,0,91.63,15.0,EXW,Received,Ambiguous supplier ID,
+Q0042,P011,S003,2026-12-01,2027-01-31,GBP,21.49,100,50,8,27.83,23.0,EXW,Received,Ambiguous supplier ID,
+Q0049,P013, S002 ,2026-12-01,2027-01-31,EUR,8.89,200,50,0,60.78,16.0,EXW,Received,Invalid supplier ID,
+Q0052,P013,S003,2026-12-01,2027-01-31,GBP,5.66,200,20,5,88.72,25.0,UNKNOWN,Received,Ambiguous supplier ID,
+Q0072,P018,S003,2026-12-01,2027-01-31,GBP,16.73,100,10,8,103.43,11.0,FCA,Received,Ambiguous supplier ID,
+Q0005,P002,S007,2026-12-01,2027-01-31,EUR,25.61,100,20,0,80.85,25.0,EXW,Received,Conflicting quotation ID,True
+Q0001,P001,S004,2026-12-01,2027-01-31,CHF,,200,50,8,125.47,8.0,FCA,Received,Missing price,False
+Q0004,P001,S009,2026-12-01,2027-01-31,JPY,-25.0,200,10,2,20611.27,24.0,DAP,Received,Negative price,False
+Q0010,P003,S004,2026-12-01,2027-01-31,USX,42.47,50,20,5,32.1,11.0,DAP,Received,Invalid currency,False
+Q0019,P005,S002,2026-12-01,2026-11-01,EUR,30.06,200,20,8,76.04,18.0,EXW,Received,Invalid validity period,False
+Q0025,P007,S001,2026-12-01,2027-01-31,EUR,54.43,50,50,125,57.08,8.0,DAP,Received,Invalid discount,False
+Q0028,P007,S009,2026-12-01,2027-01-31,JPY,7128.55,0,50,0,7696.61,25.0,DAP,Received,Zero quantity,False
+Q0034,P009,S006,2026-12-01,2027-01-31,JPY,50345.05,50,50,5,-10.0,25.0,DAP,Received,Negative freight,False
+Q0043,P011,S007,2026-12-01,2027-01-31,EUR,,100,10,2,140.88,17.0,DAP,Received,Missing price,False
+Q0046,P012,S007,2026-13-01,2027-01-31,EUR,381.85,200,20,5,105.8,12.0,DAP,Received,Invalid date,False
+Q0064,P016,S010,2026-12-01 00:00:00,2027-01-31 00:00:00,CHF,0.0,100,20,8,86.11,23.0,EXW,Received,Zero unit price,False
+Q0067,P017,S008,2026-12-01 00:00:00,2027-01-31 00:00:00,USD,22.04,500,20,5,,14.0,EXW,Received,Missing freight cost,False
